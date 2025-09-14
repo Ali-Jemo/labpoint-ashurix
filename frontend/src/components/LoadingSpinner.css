@@ -1,0 +1,11 @@
+.loading-spinner {
+  border: 2px solid rgba(var(--text-primary), 0.3); /* Light grey from theme */
+  border-top: 2px solid var(--primary-green); /* Primary color from theme */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

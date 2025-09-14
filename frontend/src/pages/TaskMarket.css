@@ -1,0 +1,12 @@
+.task-market-page {
+    padding: 1.5rem;
+}
+
+.task-market-page h1 {
+    margin-bottom: 0.5rem;
+}
+
+.task-market-page > p {
+    margin-bottom: 2rem;
+    color: var(--text-medium);
+}

@@ -1,0 +1,29 @@
+.wallet-page {
+    padding: 1.5rem;
+}
+
+.wallet-page h1 {
+    margin-bottom: 1rem;
+}
+
+.wallet-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.transactions-history {
+    margin-top: 2rem;
+}
+
+.transactions-history h3 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.transaction-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}

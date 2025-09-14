@@ -1,0 +1,51 @@
+.dashboard-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--primary-green), var(--background-dark));
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.user-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-name {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-name h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+#user-greeting {
+  color: var(--text-medium);
+  font-size: 0.9rem;
+}
+
+.notifications-icon {
+  position: relative;
+  cursor: pointer;
+  color: var(--text-light);
+}
+
+.notifications-icon .badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background-color: #D32F2F; /* Red color for badge */
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+}

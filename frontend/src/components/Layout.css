@@ -1,0 +1,11 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  /* Removed padding: 1.5rem; */
+  padding-bottom: 80px; /* Space for bottom nav */
+}

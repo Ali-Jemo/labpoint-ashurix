@@ -1,0 +1,13 @@
+.notifications-page {
+    padding: 1.5rem;
+}
+
+.notifications-page h1 {
+    margin-bottom: 1.5rem;
+}
+
+.notification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}

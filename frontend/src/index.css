@@ -1,0 +1,83 @@
+/* Minimal reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base variables (non-theme specific, e.g., font-family) */
+:root {
+    --font-family: 'Cairo', sans-serif;
+    --border-radius: 12px; /* Common border radius */
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --primary-green: #1B5E20;
+    --primary-green-dark: #103a13;
+    --secondary-gold: #FFD700;
+    --secondary-gold-dark: #FFA000;
+    --secondary-gold-light: #FFF59D;
+    --background-dark: #0F1419;
+    --surface-dark: #1D2939;
+    --border-dark: #344054;
+    --text-primary: #F2F4F7; /* Renamed text-light to text-primary */
+    --text-secondary: #98A2B3; /* Renamed text-medium to text-secondary */
+    --text-tertiary: #667085; /* Renamed text-dark to text-tertiary */
+
+    /* Specific dark mode overrides */
+    color-scheme: dark;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+    --primary-green: #4CAF50;
+    --primary-green-dark: #388E3C;
+    --secondary-gold: #FFC107;
+    --secondary-gold-dark: #FFB300;
+    --secondary-gold-light: #FFECB3;
+    --background-dark: #F0F2F5; /* Light background */
+    --surface-dark: #FFFFFF; /* Light card/surface background */
+    --border-dark: #E0E0E0; /* Light border */
+    --text-primary: #212121; /* Dark text */
+    --text-secondary: #757575; /* Medium text */
+    --text-tertiary: #BDBDBD; /* Light text */
+
+    /* Specific light mode overrides */
+    color-scheme: light;
+}
+
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-dark); /* Now theme-dependent */
+  color: var(--text-primary); /* Now theme-dependent */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease; /* Smooth theme transition */
+}
+
+/* Add Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+/* General Button Styles */
+.btn-secondary {
+    background: var(--surface-dark);
+    color: var(--text-primary);
+    border: 1px solid var(--border-dark);
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background: var(--border-dark);
+    border-color: var(--text-secondary);
+}
+
+.btn-secondary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

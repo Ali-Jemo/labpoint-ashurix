@@ -1,0 +1,37 @@
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--surface-dark);
+  padding: 1rem;
+  border-radius: 8px;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+.transaction-info h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.transaction-date {
+  font-size: 0.8rem;
+  color: var(--text-medium);
+}
+
+.transaction-amount {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.transaction-amount.positive {
+  color: #4CAF50; /* Green */
+}
+
+.transaction-amount.negative {
+  color: #F44336; /* Red */
+}

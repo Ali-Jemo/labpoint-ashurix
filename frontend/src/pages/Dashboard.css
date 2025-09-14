@@ -1,0 +1,17 @@
+.dashboard-page {
+    /* No padding here, as Header has its own, and content below will have margins */
+}
+
+.dashboard-page .dashboard-content {
+  /* Removed padding from here, components will manage their own spacing */
+}
+
+.dashboard-page h2 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.tasks-section {
+    margin: 1.5rem; /* Add margin to separate from Quick Actions */
+}
